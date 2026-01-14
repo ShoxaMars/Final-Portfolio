@@ -1,0 +1,155 @@
+:root{
+  --bg:#0f1724;
+  --second:#1e293b;
+  --main:#00c9a7;
+  --text:#cbd5e1;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+
+.header{
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:20px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:var(--bg);
+  z-index:100;
+}
+
+.logo{
+  font-size:22px;
+  color:#fff;
+  font-weight:600;
+}
+
+.navbar a{
+  margin-left:30px;
+  color:var(--text);
+}
+
+.navbar a.active,
+.navbar a:hover{
+  color:var(--main);
+}
+
+#menu-icon{
+  font-size:32px;
+  display:none;
+}
+
+
+section{
+  padding:120px 10%;
+}
+
+
+.home{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:50px;
+}
+
+.hexagon{
+  width:280px;
+  height:320px;
+  background:var(--main);
+  clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.hexagon img{
+  width:90%;
+}
+
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 30px;
+  background:var(--main);
+  color:#000;
+  border-radius:30px;
+}
+
+
+.services-container{
+  display:flex;
+  gap:20px;
+}
+
+.services-box{
+  flex:1;
+  background:var(--second);
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+}
+
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.project img{
+  width:100%;
+  border-radius:15px;
+}
+
+
+.contact-form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding:12px;
+  background:var(--second);
+  border:none;
+  color:#fff;
+  border-radius:10px;
+}
+
+
+.footer{
+  text-align:center;
+  padding:30px;
+  background:#020617;
+}
+
+
+@media(max-width:768px){
+  #menu-icon{display:block;}
+  .navbar{display:none;}
+
+  .home{
+    flex-direction:column-reverse;
+    text-align:center;
+  }
+
+  .services-container{
+    flex-direction:column;
+  }
+}
